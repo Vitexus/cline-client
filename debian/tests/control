@@ -1,0 +1,3 @@
+Test-Command: cline --version
+Depends: @
+Restrictions: allow-stderr

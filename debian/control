@@ -1,0 +1,22 @@
+Source: cline
+Section: devel
+Priority: optional
+Maintainer: Vítězslav Dvořák <info@vitexsoftware.cz>
+Build-Depends: debhelper-compat (= 13), curl, ca-certificates
+Standards-Version: 4.7.0
+Homepage: https://github.com/cline/cline
+Vcs-Git: https://github.com/VitexSoftware/cline-deb.git
+Vcs-Browser: https://github.com/VitexSoftware/cline-deb
+Rules-Requires-Root: no
+
+Package: cline
+Architecture: amd64 arm64
+Depends: ${misc:Depends}, ${shlibs:Depends}, ca-certificates
+Description: autonomous coding agent for the terminal
+ Cline CLI creates and edits files, runs commands, uses MCP servers and
+ talks to any OpenAI-compatible API, such as a local llama.cpp server.
+ .
+ This package ships the self-contained upstream binary (Bun runtime and
+ application in one executable) from the npm package @cline/cli-linux-*;
+ no Node.js or npm modules are needed at run time. The built-in self-update
+ is disabled, updates come through apt.

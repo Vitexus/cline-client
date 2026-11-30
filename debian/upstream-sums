@@ -1,0 +1,5 @@
+# Upstream Cline CLI release packaged here. Update with debian/update-upstream.sh.
+# Hashes are the npm registry "dist.integrity" values (sha512) as hex.
+VERSION=3.0.76
+SHA512_amd64=06c45fa72895884930fd0dc2bf18df4b9833122d587f5d6365839016dec602bbe4d164b2776b9f2f6497dbc0b89a7ab247b9fb46c052a0dab2c89aea9e995aec
+SHA512_arm64=37f4ef1a7dda2051b1003ae700baba71a9b41a91fac3c1d99326c5ce4faa7e84a3809d9304c4cf90f5943ac73f0a2a9b838653cd2de072a2ba9bbd93168fab25

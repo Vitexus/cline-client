@@ -1,0 +1,16 @@
+#!/usr/bin/make -f
+
+%:
+	dh $@
+
+override_dh_auto_build:
+	sh debian/get-cline.sh
+
+override_dh_auto_install:
+	install -D -m 0755 debian/cline-dl/package/bin/cline debian/cline/usr/lib/cline/cline
+	install -D -m 0755 debian/cline.sh debian/cline/usr/bin/cline
+
+# The Bun standalone executable carries the application appended to the ELF;
+# stripping or dwz-compressing it destroys the payload.
+override_dh_strip override_dh_dwz:
+

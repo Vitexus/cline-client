@@ -1,0 +1,8 @@
+debian/.debhelper/
+debian/cline/
+debian/cline-dl/
+debian/cline.substvars
+debian/debhelper-build-stamp
+debian/files
+debian/*.debhelper
+debian/*.log

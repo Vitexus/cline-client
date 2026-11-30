@@ -1,0 +1,8 @@
+# Bun standalone executable must not be stripped (see debian/rules).
+cline: unstripped-binary-or-object [usr/lib/cline/cline]
+# Prebuilt upstream Bun executable: statically embeds its own libraries and
+# is linked by upstream's toolchain, it cannot be rebuilt with Debian flags.
+cline: embedded-library libjpeg [usr/lib/cline/cline]
+cline: hardening-no-pie [usr/lib/cline/cline]
+cline: hardening-no-relro [usr/lib/cline/cline]
+cline: no-manual-page [usr/bin/cline]

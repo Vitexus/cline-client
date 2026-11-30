@@ -1,0 +1,7 @@
+cline (3.0.76) unstable; urgency=medium
+
+  * Initial package: upstream prebuilt binary from @cline/cli-linux-x64
+    and @cline/cli-linux-arm64 3.0.76 (sha512 verified at build time),
+    wrapper disables self-update and passes the system CA bundle to Bun.
+
+ -- Vítězslav Dvořák <info@vitexsoftware.cz>  Mon, 30 Nov 2026 18:00:00 +0100
