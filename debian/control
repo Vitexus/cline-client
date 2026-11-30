@@ -1,4 +1,4 @@
-Source: cline
+Source: cline-client
 Section: devel
 Priority: optional
 Maintainer: Vítězslav Dvořák <info@vitexsoftware.cz>
@@ -9,9 +9,14 @@ Vcs-Git: https://github.com/Vitexus/cline-client.git
 Vcs-Browser: https://github.com/Vitexus/cline-client
 Rules-Requires-Root: no
 
-Package: cline
+Package: cline-client
 Architecture: amd64 arm64
 Depends: ${misc:Depends}, ${shlibs:Depends}, ca-certificates
+# The CLI was first built under the name "cline", which clashes with the
+# official Cline Desktop .deb (Package: cline, 0.0.x). Take over /usr/bin/cline
+# from that early 3.x CLI build without touching the desktop app.
+Breaks: cline (>= 3~)
+Replaces: cline (>= 3~)
 Description: autonomous coding agent for the terminal
  Cline CLI creates and edits files, runs commands, uses MCP servers and
  talks to any OpenAI-compatible API, such as a local llama.cpp server.
@@ -20,3 +25,6 @@ Description: autonomous coding agent for the terminal
  application in one executable) from the npm package @cline/cli-linux-*;
  no Node.js or npm modules are needed at run time. The built-in self-update
  is disabled, updates come through apt.
+ .
+ The command is /usr/bin/cline; it can be installed alongside the official
+ Cline Desktop package (package "cline", commands cline-app and cline-cli).

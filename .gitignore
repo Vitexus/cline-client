@@ -1,7 +1,7 @@
 debian/.debhelper/
-debian/cline/
+debian/cline-client/
 debian/cline-dl/
-debian/cline.substvars
+debian/cline-client.substvars
 debian/debhelper-build-stamp
 debian/files
 debian/*.debhelper

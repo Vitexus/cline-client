@@ -1,6 +1,8 @@
-cline (3.0.76) unstable; urgency=medium
+cline-client (3.0.76) unstable; urgency=medium
 
-  * Initial package: upstream prebuilt binary from @cline/cli-linux-x64
+  * Initial package, named cline-client so it can coexist with the official
+    Cline Desktop .deb (Package: cline).
+  * Prebuilt upstream binary from @cline/cli-linux-x64
     and @cline/cli-linux-arm64 3.0.76 (sha512 verified at build time),
     wrapper disables self-update and passes the system CA bundle to Bun.
 
