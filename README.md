@@ -1,4 +1,4 @@
-# cline-deb
+# cline-client
 
 Debian packaging of the [Cline](https://github.com/cline/cline) CLI – an autonomous
 coding agent for the terminal.

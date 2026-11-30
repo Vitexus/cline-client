@@ -5,8 +5,8 @@ Maintainer: Vítězslav Dvořák <info@vitexsoftware.cz>
 Build-Depends: debhelper-compat (= 13), curl, ca-certificates
 Standards-Version: 4.7.0
 Homepage: https://github.com/cline/cline
-Vcs-Git: https://github.com/VitexSoftware/cline-deb.git
-Vcs-Browser: https://github.com/VitexSoftware/cline-deb
+Vcs-Git: https://github.com/Vitexus/cline-client.git
+Vcs-Browser: https://github.com/Vitexus/cline-client
 Rules-Requires-Root: no
 
 Package: cline
